@@ -1,0 +1,19 @@
+# Python virtual environment (never commit this - it's huge and machine-specific)
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# macOS junk
+.DS_Store
+
+# Claude Code local config
+.claude/
+
+# The zip is redundant once the CSV is extracted
+archive.zip
