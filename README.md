@@ -72,6 +72,23 @@ you more than *how rich they are*.
 
 ## Charts
 
+### Schooling vs life expectancy — 2015 cross-section
+
+![Schooling vs life expectancy, WHO 2015](charts/schooling_vs_life_2015.png)
+
+A presentation-quality version of the headline finding ([make_scatter.py](make_scatter.py)).
+Developing countries are greyed out so the eye reads the overall shape; Developed countries carry
+the single accent colour. The four labelled countries are the actual extremes on each axis
+(highest/lowest schooling and life expectancy), found from the data rather than hardcoded.
+
+> **Note on the two correlation figures.** The notebook reports schooling's correlation across
+> *all* years (**r = 0.75**, ~2,900 country-years — see the table above). The chart is a single-year
+> **2015 cross-section**, where the relationship is tighter (**r = 0.82**, 173 countries): pooling
+> 16 years of every country adds within-country noise that dilutes the all-years figure. Both are
+> correct; they measure different slices.
+
+### Full analysis — all years
+
 ![Analysis charts](charts/analysis.png)
 
 *Clockwise from top-left: life-expectancy distribution by development status; schooling vs life

@@ -15,5 +15,8 @@ __pycache__/
 # Claude Code local config
 .claude/
 
+# Editor settings (contains machine-specific absolute paths)
+.vscode/
+
 # The zip is redundant once the CSV is extracted
 archive.zip
